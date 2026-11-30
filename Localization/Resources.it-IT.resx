@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="DeviceFriendlyName" xml:space="preserve"><value>Stampante Fiscale Epson RT</value></data>
+  <data name="FactoryDescription" xml:space="preserve"><value>Stampante Fiscale Epson RT (LAN / ePOS-Print XML)</value></data>
+  <data name="DeviceNotStarted" xml:space="preserve"><value>Stampante fiscale Epson RT non avviata.</value></data>
+  <data name="StatusRunning" xml:space="preserve"><value>Connessa</value></data>
+  <data name="StatusStopped" xml:space="preserve"><value>Arrestata</value></data>
+  <data name="StatusFaulted" xml:space="preserve"><value>Errore</value></data>
+  <data name="StatusInactivePeriod" xml:space="preserve"><value>Periodo Inattivo - Chiusura Z richiesta</value></data>
+  <data name="ErrorTitle" xml:space="preserve"><value>Errore</value></data>
+  <data name="OkButton" xml:space="preserve"><value>OK</value></data>
+  <data name="CancelButton" xml:space="preserve"><value>Annulla</value></data>
+  <data name="YesButton" xml:space="preserve"><value>Si</value></data>
+  <data name="NoButton" xml:space="preserve"><value>No</value></data>
+  <data name="ProgressPrintingReceipt" xml:space="preserve"><value>Stampa documento commerciale su Epson RT...</value></data>
+  <data name="ProgressPrintingVoid" xml:space="preserve"><value>Annullo documento commerciale su Epson RT...</value></data>
+  <data name="ProgressPrintingRefund" xml:space="preserve"><value>Stampa documento di reso su Epson RT...</value></data>
+  <data name="ProgressPrintingXReport" xml:space="preserve"><value>Stampa lettura X su Epson RT...</value></data>
+  <data name="ProgressPrintingZReport" xml:space="preserve"><value>Chiusura fiscale giornaliera (Z) su Epson RT...</value></data>
+  <data name="ProgressOpeningDrawer" xml:space="preserve"><value>Apertura cassetto contanti...</value></data>
+  <data name="ProgressResettingPrinter" xml:space="preserve"><value>Reset stampante Epson RT in corso...</value></data>
+  <data name="SettingHostLabel" xml:space="preserve"><value>IP / Hostname stampante</value></data>
+  <data name="SettingPortLabel" xml:space="preserve"><value>Porta HTTP/HTTPS</value></data>
+  <data name="SettingSerialNumberLabel" xml:space="preserve"><value>Matricola Fiscale RT (11 caratteri, fallback)</value></data>
+  <data name="SettingUseHttpsLabel" xml:space="preserve"><value>Usa HTTPS</value></data>
+  <data name="SettingIgnoreSslLabel" xml:space="preserve"><value>Ignora certificato SSL self-signed</value></data>
+  <data name="SettingTimeoutLabel" xml:space="preserve"><value>Timeout (ms)</value></data>
+  <data name="SettingOperatorLabel" xml:space="preserve"><value>Codice operatore predefinito</value></data>
+  <data name="SettingDefaultDepartmentLabel" xml:space="preserve"><value>Reparto IVA predefinito (1-99)</value></data>
+  <data name="SettingFontWidthLabel" xml:space="preserve"><value>Caratteri per riga (80mm = 48)</value></data>
+  <data name="SettingOpenDrawerOnCashLabel" xml:space="preserve"><value>Apri cassetto su pagamento contanti</value></data>
+  <data name="SettingUseNdcRefundModeLabel" xml:space="preserve"><value>Usa printRecRefund per resi parziali (SET 14/58 = SI)</value></data>
+  <data name="SettingEnableLiveOrderDisplayLabel" xml:space="preserve"><value>Aggiorna display cliente alle modifiche ordine</value></data>
+  <data name="SettingAutoResetLabel" xml:space="preserve"><value>Reset automatico su errore stato sporco</value></data>
+  <data name="SettingLogXmlLabel" xml:space="preserve"><value>Log completo XML SOAP (debug)</value></data>
+  <data name="PaymentCash" xml:space="preserve"><value>Contanti (0:0)</value></data>
+  <data name="PaymentCheck" xml:space="preserve"><value>Assegno (1:0)</value></data>
+  <data name="PaymentCard" xml:space="preserve"><value>Pagamento Elettronico</value></data>
+  <data name="PaymentDebitCard" xml:space="preserve"><value>Bancomat / POS (2:1)</value></data>
+  <data name="PaymentCreditCard" xml:space="preserve"><value>Carta di Credito (2:2)</value></data>
+  <data name="PaymentDigitalApp" xml:space="preserve"><value>Pagamento Digitale / App (2:3)</value></data>
+  <data name="PaymentTicket" xml:space="preserve"><value>Ticket / Buono Pasto (3:1)</value></data>
+  <data name="PaymentMultipleTickets" xml:space="preserve"><value>Ticket Multipli (4:1)</value></data>
+  <data name="PaymentNotPaid" xml:space="preserve"><value>Non Riscosso / Credito (5:0)</value></data>
+  <data name="PaymentNotPaidInvoice" xml:space="preserve"><value>Non Riscosso - Segue Fattura (5:3)</value></data>
+  <data name="PaymentMultiPurposeVoucher" xml:space="preserve"><value>Buono Multiuso (6:1)</value></data>
+  <data name="ReceiptItemDiscount" xml:space="preserve"><value>Sconto articolo</value></data>
+  <data name="ReceiptItemSurcharge" xml:space="preserve"><value>Maggiorazione articolo</value></data>
+  <data name="ReceiptSubtotalDiscount" xml:space="preserve"><value>Sconto subtotale</value></data>
+  <data name="ReceiptSubtotalSurcharge" xml:space="preserve"><value>Maggiorazione subtotale</value></data>
+  <data name="LotteryButtonDefault" xml:space="preserve"><value>Lotteria Scontrini</value></data>
+  <data name="LotteryButtonSetFormat" xml:space="preserve"><value>Lotteria: {0}</value></data>
+  <data name="LotteryPopupTitle" xml:space="preserve"><value>Inserisci Codice Lotteria (8 caratteri)</value></data>
+  <data name="LotteryInvalidTitle" xml:space="preserve"><value>Codice Lotteria non valido</value></data>
+  <data name="LotteryInvalidMessage" xml:space="preserve"><value>Il codice Lotteria degli Scontrini deve essere composto esattamente da 8 caratteri alfanumerici (A-Z, 0-9).</value></data>
+  <data name="MenuZReport" xml:space="preserve"><value>Epson RT - Chiusura Giornaliera (Z)</value></data>
+  <data name="MenuXReport" xml:space="preserve"><value>Epson RT - Lettura X</value></data>
+  <data name="MenuResetPrinter" xml:space="preserve"><value>Epson RT - Reset Stampante</value></data>
+  <data name="DirectIoQueryStatus" xml:space="preserve"><value>Epson RT - Verifica Stato</value></data>
+  <data name="ConfirmZReportTitle" xml:space="preserve"><value>Chiusura Fiscale Giornaliera (Z)</value></data>
+  <data name="ConfirmZReportMessage" xml:space="preserve"><value>Eseguire ora la chiusura fiscale giornaliera (Report Z) sulla stampante Epson RT?</value></data>
+  <data name="ZReportSuccessMessage" xml:space="preserve"><value>Chiusura fiscale giornaliera (Report Z) completata.</value></data>
+  <data name="XReportSuccessMessage" xml:space="preserve"><value>Lettura X stampata correttamente.</value></data>
+  <data name="ResetPrinterSuccessMessage" xml:space="preserve"><value>Reset stampante Epson RT completato.</value></data>
+  <data name="DisplayWelcomeLine1" xml:space="preserve"><value>BENVENUTI</value></data>
+  <data name="DisplayWelcomeLine2" xml:space="preserve"><value>CASSA PRONTA</value></data>
+  <data name="DisplayGoodbyeLine1" xml:space="preserve"><value>ARRIVEDERCI</value></data>
+  <data name="DisplayGoodbyeLine2" xml:space="preserve"><value>E GRAZIE</value></data>
+  <data name="DisplayTotalPrefix" xml:space="preserve"><value>TOTALE</value></data>
+  <data name="DisplayCustomerAdded" xml:space="preserve"><value>CLIENTE</value></data>
+  <data name="DisplayXReportLine1" xml:space="preserve"><value>LETTURA X</value></data>
+  <data name="DisplayXReportLine2" xml:space="preserve"><value>ATTENDERE...</value></data>
+  <data name="DisplayZReportLine1" xml:space="preserve"><value>CHIUSURA GIORNALIERA</value></data>
+  <data name="DisplayZReportLine2" xml:space="preserve"><value>IN CORSO ATTENDERE..</value></data>
+  <data name="RefundSelectReceiptTitle" xml:space="preserve"><value>Seleziona scontrino fiscale originario</value></data>
+  <data name="RefundRecentItemFormat" xml:space="preserve"><value>Z {0:0000} - Doc {1:0000} ({2:dd/MM/yyyy}) - {3:0.00}</value></data>
+  <data name="RefundManualEntryOption" xml:space="preserve"><value>Inserisci dati scontrino manualmente...</value></data>
+  <data name="RefundEnterZNumberTitle" xml:space="preserve"><value>Numero chiusura Z originaria (4 cifre)</value></data>
+  <data name="RefundEnterReceiptNumberTitle" xml:space="preserve"><value>Numero scontrino originario (4 cifre)</value></data>
+  <data name="RefundEnterDateTitle" xml:space="preserve"><value>Data emissione scontrino originario</value></data>
+  <data name="RefundEnterSerialTitle" xml:space="preserve"><value>Matricola stampante RT (11 caratteri)</value></data>
+  <data name="RefundModeTitle" xml:space="preserve"><value>Tipo Documento Fiscale</value></data>
+  <data name="RefundModeMessage" xml:space="preserve"><value>Vuoi emettere un Annullo Totale o un Reso Merce Parziale?</value></data>
+  <data name="RefundModeFullVoidButton" xml:space="preserve"><value>Annullo Totale</value></data>
+  <data name="RefundModePartialButton" xml:space="preserve"><value>Reso Parziale</value></data>
+  <data name="RefundCancelledByOperator" xml:space="preserve"><value>Operazione di annullo/reso annullata dall'operatore.</value></data>
+  <data name="ErrorRefundReferenceMissing" xml:space="preserve"><value>Riferimento scontrino fiscale originario non trovato.</value></data>
+  <data name="ErrorPaperEmpty" xml:space="preserve"><value>Carta esaurita sulla stampante Epson RT (EPTR_REC_EMPTY). Sostituire il rotolo e riprovare.</value></data>
+  <data name="ErrorCoverOpen" xml:space="preserve"><value>Coperchio stampante Epson RT aperto (EPTR_COVER_OPEN). Chiudere il coperchio e riprovare.</value></data>
+  <data name="ErrorPrinterErrorFormat" xml:space="preserve"><value>Errore fiscale/semantico Epson RT (PRINTER ERROR, stato: {0}). Verificare reparti IVA, sconti o eseguire Reset Stampante.</value></data>
+  <data name="ErrorNoAnswer" xml:space="preserve"><value>Stampante Epson RT non raggiungibile in rete (FP_NO_ANSWER). Verificare accensione e indirizzo IP.</value></data>
+  <data name="ErrorHttpFormat" xml:space="preserve"><value>Errore HTTP Epson RT {0}: {1}</value></data>
+  <data name="ErrorGenericFormat" xml:space="preserve"><value>Errore Epson RT [{0}] (stato: {1}).</value></data>
+  <data name="ErrorUnmappedVatFormat" xml:space="preserve"><value>Articolo '{0}' con reparto IVA non mappato (TaxId='{1}', IVA={2:0.##}%). Configurare FiscalRegisterTaxItems in BackOffice.</value></data>
+  <data name="InactivePeriodPopupTitle" xml:space="preserve"><value>Periodo Inattivo Stampante RT</value></data>
+  <data name="InactivePeriodPopupMessage" xml:space="preserve"><value>La stampante fiscale Epson RT è in Periodo Inattivo. È necessario effettuare una chiusura fiscale (Report Z) prima di procedere all'emissione di uno scontrino.&#10;&#10;Vuoi eseguire ora la chiusura fiscale (Report Z)?</value></data>
+  <data name="InactivePeriodRunZButton" xml:space="preserve"><value>Esegui Chiusura Z</value></data>
+  <data name="InactivePeriodStartupWarning" xml:space="preserve"><value>Stampante Epson RT in Periodo Inattivo: è necessario effettuare una chiusura fiscale (Report Z) prima di emettere scontrini.</value></data>
+  <data name="InactivePeriodRequiredError" xml:space="preserve"><value>Impossibile emettere lo scontrino: la stampante Epson RT è in Periodo Inattivo. Effettuare prima una chiusura fiscale (Report Z).</value></data>
+  <data name="SettingEmissionModeLabel" xml:space="preserve"><value>Modalità Emissione Scontrino Predefinita</value></data>
+  <data name="EmissionModePaperLabel" xml:space="preserve"><value>Cartaceo Standard</value></data>
+  <data name="EmissionModeDigitalOnlyLabel" xml:space="preserve"><value>Solo Digitale Smart (Paperless)</value></data>
+  <data name="EmissionModeSmartQrLabel" xml:space="preserve"><value>Digitale Smart + Tagliandino QR</value></data>
+  <data name="SettingSmartBaseUrlLabel" xml:space="preserve"><value>URL Base Portale Scontrino Smart (vuoto = RT 9226)</value></data>
+  <data name="SettingQrCodeSizeLabel" xml:space="preserve"><value>Dimensione Modulo QR Code (2-8)</value></data>
+  <data name="SettingQrSlipHeaderLabel" xml:space="preserve"><value>Intestazione Tagliandino QR</value></data>
+  <data name="SmartButtonPaper" xml:space="preserve"><value>Scontrino: Cartaceo</value></data>
+  <data name="SmartButtonSmartQr" xml:space="preserve"><value>Scontrino: Smart QR</value></data>
+  <data name="ProgressPrintingSmartReceipt" xml:space="preserve"><value>Emissione Scontrino Smart digitale su Epson RT...</value></data>
+  <data name="ProgressPrintingQrSlip" xml:space="preserve"><value>Stampa tagliandino QR non fiscale...</value></data>
+  <data name="QrSlipDefaultHeader" xml:space="preserve"><value>PROMEMORIA D'ORDINE</value></data>
+  <data name="QrSlipOrderNumberFormat" xml:space="preserve"><value>ORDINE N. {0}</value></data>
+  <data name="QrSlipTableFormat" xml:space="preserve"><value>Tavolo: {0}</value></data>
+  <data name="QrSlipOperatorFormat" xml:space="preserve"><value>Op: {0}</value></data>
+  <data name="QrSlipSubtitle" xml:space="preserve"><value>Scontrino Commerciale Telematico Online</value></data>
+  <data name="QrSlipDateTimeFormat" xml:space="preserve"><value>Data/Ora: {0:dd/MM/yyyy HH:mm}</value></data>
+  <data name="QrSlipTotalFormat" xml:space="preserve"><value>TOTALE PAGATO: {0:0.00} EUR</value></data>
+  <data name="QrSlipScanPrompt" xml:space="preserve"><value>Inquadra il QR Code per lo scontrino fiscale</value></data>
+  <data name="QrSlipNonFiscalDisclaimer" xml:space="preserve"><value>Documento non valido ai fini fiscali (RT)</value></data>
+  <data name="SmartQrSlipFailedWarningFormat" xml:space="preserve"><value>Scontrino fiscale digitale ordine #{0} registrato, ma stampa tagliandino QR fallita: {1}</value></data>
+  <data name="SmartReceiptFallbackToPaperWarning" xml:space="preserve"><value>Scontrino Smart non supportato da questa stampante/firmware RT: emesso scontrino cartaceo standard.</value></data>
+</root>

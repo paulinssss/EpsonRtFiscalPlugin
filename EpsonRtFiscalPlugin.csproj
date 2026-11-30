@@ -1,0 +1,54 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <SyrveApiVersion Condition="'$(SyrveApiVersion)' == ''">V8</SyrveApiVersion>
+    <AssemblyName>Resto.Front.Api.EpsonRtFiscalPlugin</AssemblyName>
+    <RootNamespace>Resto.Front.Api.EpsonRtFiscalPlugin</RootNamespace>
+    <Version>1.4.0</Version>
+    <NeutralLanguage>en</NeutralLanguage>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <OutputPath>bin\$(Configuration)\Resto.Front.Api.EpsonRtFiscalPlugin.$(SyrveApiVersion)\</OutputPath>
+    <IntermediateOutputPath>obj\$(Configuration)\$(SyrveApiVersion)\</IntermediateOutputPath>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(SyrveApiVersion)' == 'V8'">
+    <DefineConstants>$(DefineConstants);SYRVE_API_V8</DefineConstants>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(SyrveApiVersion)' == 'V9'">
+    <DefineConstants>$(DefineConstants);SYRVE_API_V9</DefineConstants>
+  </PropertyGroup>
+
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugType>full</DebugType>
+  </PropertyGroup>
+
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="System.Net.Http" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="Manifest.xml" Condition="'$(SyrveApiVersion)' == 'V8'">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Update="Manifest.V9.xml" Condition="'$(SyrveApiVersion)' == 'V9'">
+      <TargetPath>Manifest.xml</TargetPath>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Resto.Front.Api.V8" Version="8.7.6032" Condition="'$(SyrveApiVersion)' == 'V8'" />
+    <PackageReference Include="Resto.Front.Api.V9" Version="9.5.6059" Condition="'$(SyrveApiVersion)' == 'V9'" />
+    <PackageReference Include="System.Reactive" Version="4.2.0">
+      <PrivateAssets>all</PrivateAssets>
+    </PackageReference>
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+  </ItemGroup>
+</Project>

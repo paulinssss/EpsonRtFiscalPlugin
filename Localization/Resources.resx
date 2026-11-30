@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="DeviceFriendlyName" xml:space="preserve"><value>Epson RT Fiscal Printer</value></data>
+  <data name="FactoryDescription" xml:space="preserve"><value>Epson RT Fiscal Printer (LAN / ePOS-Print XML)</value></data>
+  <data name="DeviceNotStarted" xml:space="preserve"><value>Epson RT fiscal printer is not started.</value></data>
+  <data name="StatusRunning" xml:space="preserve"><value>Connected</value></data>
+  <data name="StatusStopped" xml:space="preserve"><value>Stopped</value></data>
+  <data name="StatusFaulted" xml:space="preserve"><value>Error</value></data>
+  <data name="StatusInactivePeriod" xml:space="preserve"><value>Inactive Period - Z-Report required</value></data>
+  <data name="ErrorTitle" xml:space="preserve"><value>Error</value></data>
+  <data name="OkButton" xml:space="preserve"><value>OK</value></data>
+  <data name="CancelButton" xml:space="preserve"><value>Cancel</value></data>
+  <data name="YesButton" xml:space="preserve"><value>Yes</value></data>
+  <data name="NoButton" xml:space="preserve"><value>No</value></data>
+  <data name="ProgressPrintingReceipt" xml:space="preserve"><value>Printing fiscal receipt on Epson RT...</value></data>
+  <data name="ProgressPrintingVoid" xml:space="preserve"><value>Voiding fiscal receipt on Epson RT...</value></data>
+  <data name="ProgressPrintingRefund" xml:space="preserve"><value>Printing fiscal refund on Epson RT...</value></data>
+  <data name="ProgressPrintingXReport" xml:space="preserve"><value>Printing X-report on Epson RT...</value></data>
+  <data name="ProgressPrintingZReport" xml:space="preserve"><value>Closing fiscal day (Z-report) on Epson RT...</value></data>
+  <data name="ProgressOpeningDrawer" xml:space="preserve"><value>Opening cash drawer...</value></data>
+  <data name="ProgressResettingPrinter" xml:space="preserve"><value>Resetting Epson RT printer...</value></data>
+  <data name="SettingHostLabel" xml:space="preserve"><value>Printer IP / Hostname</value></data>
+  <data name="SettingPortLabel" xml:space="preserve"><value>HTTP/HTTPS Port</value></data>
+  <data name="SettingSerialNumberLabel" xml:space="preserve"><value>RT Fiscal Serial Number (11 chars, fallback)</value></data>
+  <data name="SettingUseHttpsLabel" xml:space="preserve"><value>Use HTTPS</value></data>
+  <data name="SettingIgnoreSslLabel" xml:space="preserve"><value>Ignore self-signed SSL certificate</value></data>
+  <data name="SettingTimeoutLabel" xml:space="preserve"><value>Timeout (ms)</value></data>
+  <data name="SettingOperatorLabel" xml:space="preserve"><value>Default Operator Code</value></data>
+  <data name="SettingDefaultDepartmentLabel" xml:space="preserve"><value>Default VAT Department (1-99)</value></data>
+  <data name="SettingFontWidthLabel" xml:space="preserve"><value>Characters per line (80mm = 48)</value></data>
+  <data name="SettingOpenDrawerOnCashLabel" xml:space="preserve"><value>Open drawer on cash payment</value></data>
+  <data name="SettingUseNdcRefundModeLabel" xml:space="preserve"><value>Use printRecRefund for partial refunds (SET 14/58 = YES)</value></data>
+  <data name="SettingEnableLiveOrderDisplayLabel" xml:space="preserve"><value>Update customer display on order changes</value></data>
+  <data name="SettingAutoResetLabel" xml:space="preserve"><value>Auto reset printer on dirty state error</value></data>
+  <data name="SettingLogXmlLabel" xml:space="preserve"><value>Log full SOAP XML traffic</value></data>
+  <data name="PaymentCash" xml:space="preserve"><value>Cash (0:0)</value></data>
+  <data name="PaymentCheck" xml:space="preserve"><value>Bank Check (1:0)</value></data>
+  <data name="PaymentCard" xml:space="preserve"><value>Electronic Payment</value></data>
+  <data name="PaymentDebitCard" xml:space="preserve"><value>Debit Card / POS (2:1)</value></data>
+  <data name="PaymentCreditCard" xml:space="preserve"><value>Credit Card (2:2)</value></data>
+  <data name="PaymentDigitalApp" xml:space="preserve"><value>Digital Payment / App (2:3)</value></data>
+  <data name="PaymentTicket" xml:space="preserve"><value>Meal Voucher / Ticket (3:1)</value></data>
+  <data name="PaymentMultipleTickets" xml:space="preserve"><value>Multiple Meal Vouchers (4:1)</value></data>
+  <data name="PaymentNotPaid" xml:space="preserve"><value>Unpaid / Credit (5:0)</value></data>
+  <data name="PaymentNotPaidInvoice" xml:space="preserve"><value>Unpaid - Invoice Follows (5:3)</value></data>
+  <data name="PaymentMultiPurposeVoucher" xml:space="preserve"><value>Multi-purpose Voucher (6:1)</value></data>
+  <data name="ReceiptItemDiscount" xml:space="preserve"><value>Item discount</value></data>
+  <data name="ReceiptItemSurcharge" xml:space="preserve"><value>Item surcharge</value></data>
+  <data name="ReceiptSubtotalDiscount" xml:space="preserve"><value>Subtotal discount</value></data>
+  <data name="ReceiptSubtotalSurcharge" xml:space="preserve"><value>Subtotal surcharge</value></data>
+  <data name="LotteryButtonDefault" xml:space="preserve"><value>Receipt Lottery</value></data>
+  <data name="LotteryButtonSetFormat" xml:space="preserve"><value>Lottery: {0}</value></data>
+  <data name="LotteryPopupTitle" xml:space="preserve"><value>Enter Receipt Lottery Code (8 characters)</value></data>
+  <data name="LotteryInvalidTitle" xml:space="preserve"><value>Invalid Lottery Code</value></data>
+  <data name="LotteryInvalidMessage" xml:space="preserve"><value>The Receipt Lottery code must be exactly 8 alphanumeric characters (A-Z, 0-9).</value></data>
+  <data name="MenuZReport" xml:space="preserve"><value>Epson RT - Daily Closure (Z)</value></data>
+  <data name="MenuXReport" xml:space="preserve"><value>Epson RT - X-Report</value></data>
+  <data name="MenuResetPrinter" xml:space="preserve"><value>Epson RT - Reset Printer</value></data>
+  <data name="DirectIoQueryStatus" xml:space="preserve"><value>Epson RT - Query Status</value></data>
+  <data name="ConfirmZReportTitle" xml:space="preserve"><value>Daily Fiscal Closure (Z-Report)</value></data>
+  <data name="ConfirmZReportMessage" xml:space="preserve"><value>Execute the daily fiscal closure (Z-Report) on the Epson RT printer now?</value></data>
+  <data name="ZReportSuccessMessage" xml:space="preserve"><value>Daily fiscal closure (Z-Report) completed successfully.</value></data>
+  <data name="XReportSuccessMessage" xml:space="preserve"><value>X-Report printed successfully.</value></data>
+  <data name="ResetPrinterSuccessMessage" xml:space="preserve"><value>Epson RT printer reset completed.</value></data>
+  <data name="DisplayWelcomeLine1" xml:space="preserve"><value>WELCOME</value></data>
+  <data name="DisplayWelcomeLine2" xml:space="preserve"><value>READY</value></data>
+  <data name="DisplayGoodbyeLine1" xml:space="preserve"><value>THANK YOU</value></data>
+  <data name="DisplayGoodbyeLine2" xml:space="preserve"><value>GOODBYE</value></data>
+  <data name="DisplayTotalPrefix" xml:space="preserve"><value>TOTAL</value></data>
+  <data name="DisplayCustomerAdded" xml:space="preserve"><value>CUSTOMER</value></data>
+  <data name="DisplayXReportLine1" xml:space="preserve"><value>X-REPORT</value></data>
+  <data name="DisplayXReportLine2" xml:space="preserve"><value>PLEASE WAIT...</value></data>
+  <data name="DisplayZReportLine1" xml:space="preserve"><value>DAILY CLOSURE</value></data>
+  <data name="DisplayZReportLine2" xml:space="preserve"><value>PLEASE WAIT...</value></data>
+  <data name="RefundSelectReceiptTitle" xml:space="preserve"><value>Select original fiscal receipt</value></data>
+  <data name="RefundRecentItemFormat" xml:space="preserve"><value>Z {0:0000} - Doc {1:0000} ({2:dd/MM/yyyy}) - {3:0.00}</value></data>
+  <data name="RefundManualEntryOption" xml:space="preserve"><value>Enter receipt details manually...</value></data>
+  <data name="RefundEnterZNumberTitle" xml:space="preserve"><value>Original Z-Report number (4 digits)</value></data>
+  <data name="RefundEnterReceiptNumberTitle" xml:space="preserve"><value>Original fiscal receipt number (4 digits)</value></data>
+  <data name="RefundEnterDateTitle" xml:space="preserve"><value>Original receipt date</value></data>
+  <data name="RefundEnterSerialTitle" xml:space="preserve"><value>RT Printer Serial Number (11 chars)</value></data>
+  <data name="RefundModeTitle" xml:space="preserve"><value>Fiscal Refund Type</value></data>
+  <data name="RefundModeMessage" xml:space="preserve"><value>Do you want to issue a Full Void (Annullo) or a Partial Refund (Reso)?</value></data>
+  <data name="RefundModeFullVoidButton" xml:space="preserve"><value>Full Void</value></data>
+  <data name="RefundModePartialButton" xml:space="preserve"><value>Partial Refund</value></data>
+  <data name="RefundCancelledByOperator" xml:space="preserve"><value>Fiscal refund/void cancelled by operator.</value></data>
+  <data name="ErrorRefundReferenceMissing" xml:space="preserve"><value>Original fiscal receipt reference not found.</value></data>
+  <data name="ErrorPaperEmpty" xml:space="preserve"><value>Epson RT paper roll is empty (EPTR_REC_EMPTY). Replace the paper roll and retry.</value></data>
+  <data name="ErrorCoverOpen" xml:space="preserve"><value>Epson RT printer cover is open (EPTR_COVER_OPEN). Close the cover and retry.</value></data>
+  <data name="ErrorPrinterErrorFormat" xml:space="preserve"><value>Epson RT fiscal/semantic error (PRINTER ERROR, status: {0}). Check VAT departments, discounts or reset the printer.</value></data>
+  <data name="ErrorNoAnswer" xml:space="preserve"><value>Epson RT printer did not respond on LAN (FP_NO_ANSWER). Check power and network IP.</value></data>
+  <data name="ErrorHttpFormat" xml:space="preserve"><value>Epson RT HTTP error {0}: {1}</value></data>
+  <data name="ErrorGenericFormat" xml:space="preserve"><value>Epson RT error [{0}] (status: {1}).</value></data>
+  <data name="ErrorUnmappedVatFormat" xml:space="preserve"><value>Item '{0}' has unmapped VAT department (TaxId='{1}', VAT={2:0.##}%). Configure FiscalRegisterTaxItems in BackOffice.</value></data>
+  <data name="InactivePeriodPopupTitle" xml:space="preserve"><value>Printer Inactive Period</value></data>
+  <data name="InactivePeriodPopupMessage" xml:space="preserve"><value>The Epson RT fiscal printer is in an Inactive Period (Periodo Inattivo). A fiscal daily closure (Z-Report) must be performed before issuing any receipt.&#10;&#10;Do you want to run the Z-Report now?</value></data>
+  <data name="InactivePeriodRunZButton" xml:space="preserve"><value>Run Z-Report</value></data>
+  <data name="InactivePeriodStartupWarning" xml:space="preserve"><value>Epson RT is in an Inactive Period: a fiscal closure (Z-Report) is required before issuing receipts.</value></data>
+  <data name="InactivePeriodRequiredError" xml:space="preserve"><value>Cannot issue receipt: Epson RT printer is in an Inactive Period. Perform a fiscal closure (Z-Report) first.</value></data>
+  <data name="SettingEmissionModeLabel" xml:space="preserve"><value>Default Receipt Emission Mode</value></data>
+  <data name="EmissionModePaperLabel" xml:space="preserve"><value>Paper Standard</value></data>
+  <data name="EmissionModeDigitalOnlyLabel" xml:space="preserve"><value>Digital Smart Only (Paperless)</value></data>
+  <data name="EmissionModeSmartQrLabel" xml:space="preserve"><value>Digital Smart + QR Slip</value></data>
+  <data name="SettingSmartBaseUrlLabel" xml:space="preserve"><value>Smart Receipt Portal Base URL (empty = RT 9226)</value></data>
+  <data name="SettingQrCodeSizeLabel" xml:space="preserve"><value>QR Code Module Size (2-8)</value></data>
+  <data name="SettingQrSlipHeaderLabel" xml:space="preserve"><value>QR Slip Header Title</value></data>
+  <data name="SmartButtonPaper" xml:space="preserve"><value>Receipt: Paper</value></data>
+  <data name="SmartButtonSmartQr" xml:space="preserve"><value>Receipt: Smart QR</value></data>
+  <data name="ProgressPrintingSmartReceipt" xml:space="preserve"><value>Issuing digital E-Receipt on Epson RT...</value></data>
+  <data name="ProgressPrintingQrSlip" xml:space="preserve"><value>Printing Smart QR slip...</value></data>
+  <data name="QrSlipDefaultHeader" xml:space="preserve"><value>ORDER SUMMARY</value></data>
+  <data name="QrSlipOrderNumberFormat" xml:space="preserve"><value>ORDER N. {0}</value></data>
+  <data name="QrSlipTableFormat" xml:space="preserve"><value>Table: {0}</value></data>
+  <data name="QrSlipOperatorFormat" xml:space="preserve"><value>Op: {0}</value></data>
+  <data name="QrSlipSubtitle" xml:space="preserve"><value>Online Commercial E-Receipt</value></data>
+  <data name="QrSlipDateTimeFormat" xml:space="preserve"><value>Date/Time: {0:dd/MM/yyyy HH:mm}</value></data>
+  <data name="QrSlipTotalFormat" xml:space="preserve"><value>TOTAL PAID: {0:0.00} EUR</value></data>
+  <data name="QrSlipScanPrompt" xml:space="preserve"><value>Scan QR Code to view fiscal receipt</value></data>
+  <data name="QrSlipNonFiscalDisclaimer" xml:space="preserve"><value>Non-fiscal courtesy slip (RT)</value></data>
+  <data name="SmartQrSlipFailedWarningFormat" xml:space="preserve"><value>Fiscal E-Receipt for order #{0} succeeded, but QR slip printing failed: {1}</value></data>
+  <data name="SmartReceiptFallbackToPaperWarning" xml:space="preserve"><value>Smart E-Receipt not supported by this RT printer/firmware: printed standard paper receipt instead.</value></data>
+</root>
